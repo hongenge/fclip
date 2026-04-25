@@ -1,0 +1,1 @@
+@D:\miniconda3\envs\env310\python.exe D:\py\pytools\fclip\main.py --data=D:\py\pytools\fclip\data.jsonl %*
